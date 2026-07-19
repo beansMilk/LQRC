@@ -1,0 +1,19 @@
+# ====================================
+# start_cdc_sub.srv
+# 启动 CDC 节点的话题订阅
+#
+# 请求：
+#   topic     — 要订阅的话题名
+#   frequency — 话题接收频率 (Hz)
+#
+# 响应：
+#   success    — 是否成功
+#   busy_topic — 当前占用的话题名（失败时告知谁在占用）
+#   error      — 错误描述
+# ====================================
+string topic
+int32 frequency
+---
+bool success
+string busy_topic
+string error

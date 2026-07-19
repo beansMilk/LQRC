@@ -1,0 +1,15 @@
+# ====================================
+# stop_cdc_sub.srv
+# 停止 CDC 节点的话题订阅
+#
+# 请求：
+#   busy_topic — 要停止的话题名（必须与当前活跃话题匹配）
+#
+# 响应：
+#   success    — 是否成功
+#   error      — 错误描述
+# ====================================
+string busy_topic
+---
+bool success
+string error

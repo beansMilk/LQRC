@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>cdc_download_pkg</name>
+  <version>0.1.0</version>
+  <description>The cdc_download_pkg package</description>
+
+  <maintainer email="1845656097@qq.com">user</maintainer>
+  <license>MIT</license>
+
+  <!-- 编译工具依赖 -->
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <!-- ROS 依赖 - 使用 depend 就够了，会自动包含 build/exec/export -->
+  <depend>roscpp</depend>
+  <depend>geometry_msgs</depend>
+
+  <!-- 消息生成依赖（CMakeLists.txt 中需要） -->
+  <build_depend>message_generation</build_depend>
+  <exec_depend>message_runtime</exec_depend>
+
+  <!-- 系统依赖 -->
+  <build_depend>eigen3</build_depend>
+  <build_depend>libcereal-dev</build_depend>
+  
+  <!-- CSerialPort 依赖（如果是从源码安装的） -->
+  <build_depend>cserialport</build_depend>
+  <!-- 导出标签 -->
+  <export>
+    <build_type>catkin</build_type>
+  </export>
+</package>
